@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+dist-ssr/
+*.local
+
+# Go
+go-api/go-api
+go-api/go-api.exe
+bin/
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Editor y OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
